@@ -14,9 +14,10 @@
 **Members Absent:**		None
 
 
-**Topics Discussed:**                         Additional Functionalities For The Application
-                                              Number of Users and their type
-                                              Expectations for the project and group members
+**Topics Discussed:**                          
+* Additional Functionalities For The Application
+* Number of Users and their type
+* Expectations for the project and group members
                                               
 
 
