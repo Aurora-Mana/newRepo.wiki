@@ -2,7 +2,7 @@
 **Team Name:**	Group 15	
 ***
 **Date of Meeting:**	28/03/2023
-
+***
 **Start Time:** 12:25    **End Time:** 12:40      **Meeting Location:**  Epoka Campus
 
 **Moderator:** Aurora Mana	**Recorder:**	Huerta Kalaci
@@ -21,7 +21,7 @@
 
 
 
-**Decisions Made: ** 
+**Decisions Made:**
 
  We divided the users into 4 categories:
 1.	Customer 
