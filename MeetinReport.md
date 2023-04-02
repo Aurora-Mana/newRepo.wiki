@@ -1,25 +1,25 @@
 
-Team Name:	Group 15	Date of Meeting:	28/03/2023
+***Team Name:**	Group 15	**Date of Meeting:**	28/03/2023
 
-Start Time: 12:25    End Time: 12:40      Meeting Location:  Epoka Campus
+**Start Time:** 12:25    **End Time:** 12:40      **Meeting Location:**  Epoka Campus
 
-Moderator: Aurora Mana	Recorder:	Huerta Kalaci
+**Moderator:** Aurora Mana	**Recorder:**	Huerta Kalaci
 
-Other Members Present:	Rigersa Biçaku, Tea Begaj, Kleo Mitri, Kristjan Kusta
+**Other Members Present**:	Rigersa Biçaku, Tea Begaj, Kleo Mitri, Kristjan Kusta
                          
 
 
-Members Absent:		None
+**Members Absent:**		None
 
 
-Topics Discussed:              Additional Functionalities For The Application
+**Topics Discussed:  **            Additional Functionalities For The Application
                                               Number of Users and their type
                                               Expectations for the project and group members
                                               
 
 
 
-Decisions Made:  
+**Decisions Made: ** 
 
  We divided the users into 4 categories:
 1.	Customer 
@@ -47,7 +47,7 @@ Decisions Made:
 16.	 Managers can check the list of buyers for a specific product (only the username is displayed for privacy reasons).
 17.	
 
-Bonus Functionalities that may or may not be included:
+**Bonus Functionalities that may or may not be included:**
 -	A ranking list of buyers for that week, where the top buyer can receive some type of bonus (either discount or a free product).
 -	The customers can order in advance products that are at the time out of stock or unavailable for any other reason, otherwise known as a Wishlist.
 -	Store locator: The system can include a store locator feature that shows customers the nearest physical store location based on their location.
