@@ -2,10 +2,10 @@
 **Team Name:**	Group 15	
 ***
 **Date of Meeting:**	28/03/2023
-***
-**Start Time:** 12:25    **End Time:** 12:40      **Meeting Location:**  Epoka Campus
 
-**Moderator:** Aurora Mana	**Recorder:**	Huerta Kalaci
+**Start Time:** 12:25         **End Time:** 12:40              **Meeting Location:**  Epoka Campus
+
+**Moderator:** Aurora Mana	                     **Recorder:**	Huerta Kalaci
 
 **Other Members Present**:	Rigersa Biçaku, Tea Begaj, Kleo Mitri, Kristjan Kusta
                          
@@ -14,7 +14,7 @@
 **Members Absent:**		None
 
 
-**Topics Discussed:  **            Additional Functionalities For The Application
+**Topics Discussed:**                         Additional Functionalities For The Application
                                               Number of Users and their type
                                               Expectations for the project and group members
                                               
